@@ -1,0 +1,120 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+ body{
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px 16px;
+    background: white;
+    color: #08112b;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+.todolist{
+    width: 100%;
+    max-width: 720px;
+    margin: 0 auto;
+    border: 0.3px solid grey;
+    padding: 0 20px; 
+    box-shadow: 0px 0px 5px grey;
+
+}
+h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    font-size: clamp(2rem,8vw,3.8rem);
+    margin-bottom: 25px;
+
+}
+h1 i{
+    color: #0865e8;
+}
+.input-row{
+    display: flex;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+#taskInput{
+    flex: 1;
+    min-width: 0;
+    height: 60px;
+    padding: 0 18px;
+    font-size: 1.4rem;
+    border: 2px solid #d3d8e4;
+    border-radius:8px;
+}
+#addBtn{
+     width: 115px;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: white;
+    background: #0566ff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    
+}
+.checkbox{
+    appearance:none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    border: 3px solid #b9bcc6;
+     display: grid;
+    place-content: center;
+    flex-shrink: 0; 
+   
+
+
+}
+.checkbox:checked{
+    background-color: #34c446;
+    border-color: #34c446;
+}
+.checkbox:checked::after{
+    content: "✓";
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+#taskList{
+    list-style: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+#taskList:empty{
+    display: none;
+}
+#taskList li {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 14px 16px;
+    border-bottom: 1px solid #e8eaee;
+}
+.delete{
+    margin-left: auto;  
+    padding: 10px 18px;
+    color: white;
+    background: red;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+#taskList li.done{
+    background: #e7fbe9;
+}
+#taskList li.done span{
+    text-decoration: line-through;
+    color: #737b84;
+} 
+
+
+
